@@ -1,79 +1,32 @@
-🕌 Islamic Quiz App
+# Islamic quiz
 
-An interactive Islamic Quiz Application built with React (Next.js).
-Test your knowledge about Islam with multiple-choice questions, track your score, and restart the quiz to try again.
+Answer a sequence of questions and see your score at the end of the quiz.
 
-🚀 Features
+[![CI](https://github.com/Sohail-AI-Architect/islamic_quiz_app/actions/workflows/ci.yml/badge.svg)](https://github.com/Sohail-AI-Architect/islamic_quiz_app/actions/workflows/ci.yml) ![Next.js 16.5.3](https://img.shields.io/badge/Next.js%2016.5.3-155e75?style=flat-square) ![React 19](https://img.shields.io/badge/React%2019-374151?style=flat-square) ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-6d28d9?style=flat-square)
 
-✅ Multiple-choice Islamic quiz questions
+[Check runs](https://github.com/Sohail-AI-Architect/islamic_quiz_app/actions) · [Report an issue](https://github.com/Sohail-AI-Architect/islamic_quiz_app/issues)
 
-✅ Score tracking at the end of the quiz
+## How it works
 
-✅ Highlight selected answers
+The App Router page supplies the questions. A client component tracks the selected answer, advances the question index and renders the final score.
 
-✅ Restart Quiz button to play again
+## Run locally
 
-✅ Simple and clean UI
+Use Node.js 24 and npm.
 
-🛠️ Tech Stack
-
-React (Next.js 13+)
-
-JavaScript (ES6+)
-
-CSS / Tailwind (optional)
-
-📂 Project Structure
-islamic_quiz_app/
-│── component/
-│   └── Quiz.js       # Quiz component (logic + UI)
-│── pages/
-│   └── index.js      # Home page with quiz questions
-│── public/           # Static assets (if any)
-│── package.json      # Dependencies
-│── README.md         # Project documentation
-
-▶️ How to Run
-
-Clone the repository:
-
-git clone https://github.com/your-username/islamic_quiz_app.git
-
-
-Go into the project folder:
-
+~~~sh
+git clone https://github.com/Sohail-AI-Architect/islamic_quiz_app.git
 cd islamic_quiz_app
-
-
-Install dependencies:
-
-npm install
-
-
-Run the development server:
-
+npm ci
 npm run dev
+~~~
 
+Open [localhost:3000](http://localhost:3000). No environment credentials are required.
 
-Open your browser at:
+## Verify changes
 
-http://localhost:3000
-
-📖 Example Quiz Question
-{
-  "question": "1: Sab se pehle kon se Nabi dunya me bheje gaye?",
-  "option": ["Nuh", "Ibrahim", "Adam", "Musa"],
-  "answer": "Adam"
-}
-
-📸 Screenshot
-
-(You can add a screenshot of your app here)
-
-🤝 Contributing
-
-Pull requests are welcome! For major changes, please open an issue first to discuss what you would like to change.
-
-📜 License
-
-This project is licensed under the MIT License.
+~~~sh
+npm run lint
+npm run typecheck
+npm run build
+~~~
